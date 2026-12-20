@@ -72,6 +72,10 @@ ConocoPhillips is a leading global exploration and production company, headquart
 
 Everything profiled for ConocoPhillips is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/conocophillips/](https://apis.io/providers/conocophillips/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [ConocoPhillips API](https://apis.io/apis/conocophillips/conocophillips-api/) — No public developer API is published; the company provides data via investor and vendor portals.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
@@ -80,45 +84,49 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Conocophillips Domain Security](https://apis.io/security/conocophillips/conocophillips-domain-security/)
+- [ConocoPhillips Domain Security](https://apis.io/security/conocophillips/conocophillips-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Conocophillips Plans Pricing](https://apis.io/plans/conocophillips/conocophillips-plans-pricing/)
+- [ConocoPhillips Plans Pricing](https://apis.io/plans/conocophillips/conocophillips-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Conocophillips Rate Limits](https://apis.io/rate-limits/conocophillips/conocophillips-rate-limits/)
+- [ConocoPhillips Rate Limits](https://apis.io/rate-limits/conocophillips/conocophillips-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Conocophillips Finops](https://apis.io/finops/conocophillips/conocophillips-finops/)
+- [ConocoPhillips Finops](https://apis.io/finops/conocophillips/conocophillips-finops/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.conocophillips.com)
+- [Documentation](https://www.conocophillips.com/sustainability/)
 - [Blog](https://www.conocophillips.com/news-media/archive/)
+- [Security](https://www.conocophillips.com/about-us/safety-health-security/security/)
+- [Terms of service](https://www.conocophillips.com/terms-and-conditions/)
+- [Privacy policy](https://www.conocophillips.com/privacy-policy)
 
 ## API Evangelist rating
 
-**Kin Score 5.9** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 5.0** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 49.1 |
+| Discoverability | 50.0 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 5.3 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 2.4 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
 **Agent readiness 0.6** — human-only
 
@@ -143,8 +151,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 4.9** — Energy & Utilities
+**Regulatory alignment 0.0** — Energy & Utilities
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/conocophillips/](https://apis.io/providers/conocophillips/).
 
